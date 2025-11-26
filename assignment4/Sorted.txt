@@ -1,0 +1,8 @@
+Garden Inn,3,119.99
+Mountain View,3,129.00
+City Center,4,159.75
+Beachfront Hotel,4,179.25
+Seaside Resort,4,189.50
+Grand Plaza,5,299.99
+Luxury Suites,5,349.50
+Royal Palace,5,399.00
